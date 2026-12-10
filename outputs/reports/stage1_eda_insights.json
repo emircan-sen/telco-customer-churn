@@ -1,0 +1,38 @@
+{
+  "contract_churn_pct": {
+    "Month-to-month": 42.71,
+    "One year": 11.27,
+    "Two year": 2.83
+  },
+  "internet_churn_pct": {
+    "DSL": 18.96,
+    "Fiber optic": 41.89,
+    "No": 7.4
+  },
+  "payment_churn_pct": {
+    "Bank transfer (automatic)": 16.71,
+    "Credit card (automatic)": 15.24,
+    "Electronic check": 45.29,
+    "Mailed check": 19.11
+  },
+  "numeric_by_churn": {
+    "tenure": {
+      "churn_0_median": 38.0,
+      "churn_1_median": 10.0,
+      "churn_0_mean": 37.57,
+      "churn_1_mean": 17.98
+    },
+    "MonthlyCharges": {
+      "churn_0_median": 64.42500000000001,
+      "churn_1_median": 79.65,
+      "churn_0_mean": 61.27,
+      "churn_1_mean": 74.44
+    },
+    "TotalCharges": {
+      "churn_0_median": 1679.525,
+      "churn_1_median": 703.55,
+      "churn_0_mean": 2549.91,
+      "churn_1_mean": 1531.8
+    }
+  }
+}

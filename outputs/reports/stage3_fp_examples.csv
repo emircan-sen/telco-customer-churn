@@ -1,0 +1,16 @@
+﻿customerID,tenure,Contract,InternetService,PaymentMethod,MonthlyCharges,TotalCharges,OnlineSecurity,TechSupport,Churn_True,Prob_Champion,Pred_Opt
+4927-WWOOZ,2,Month-to-month,Fiber optic,Electronic check,91.45,171.45,No,No,0,0.9216747,1
+2545-EBUPK,2,Month-to-month,Fiber optic,Electronic check,84.05,186.05,No,No,0,0.9151596,1
+2254-DLXRI,1,Month-to-month,Fiber optic,Mailed check,79.15,79.15,No,No,0,0.9134064,1
+8161-QYMTT,7,Month-to-month,Fiber optic,Electronic check,94.1,701.3,No,No,0,0.9124799,1
+1628-BIZYP,1,Month-to-month,Fiber optic,Electronic check,85.0,85.0,No,No,0,0.91231173,1
+8775-ERLNB,1,Month-to-month,Fiber optic,Electronic check,74.3,74.3,No,No,0,0.9065643,1
+6969-MVBAI,9,Month-to-month,Fiber optic,Electronic check,90.1,816.8,No,No,0,0.90573275,1
+8739-XNIKG,5,Month-to-month,Fiber optic,Electronic check,84.0,424.75,No,No,0,0.90354747,1
+5542-TBBWB,1,Month-to-month,Fiber optic,Electronic check,69.9,69.9,No,No,0,0.90297675,1
+4445-ZJNMU,9,Month-to-month,Fiber optic,Credit card (automatic),99.3,918.75,No,No,0,0.9011678,1
+8622-ZLFKO,6,Month-to-month,Fiber optic,Electronic check,90.75,512.25,No,No,0,0.8976609,1
+6630-UJZMY,4,Month-to-month,Fiber optic,Electronic check,83.25,308.05,No,No,0,0.8929672,1
+4090-KPJIP,3,Month-to-month,Fiber optic,Electronic check,74.95,212.4,No,No,0,0.88805336,1
+2077-MPJQO,7,Month-to-month,Fiber optic,Electronic check,75.4,533.05,No,No,0,0.8861557,1
+9334-GWGOW,7,Month-to-month,Fiber optic,Electronic check,74.85,485.25,No,No,0,0.878325,1

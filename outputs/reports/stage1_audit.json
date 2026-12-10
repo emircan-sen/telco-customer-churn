@@ -1,0 +1,192 @@
+{
+  "total_rows": 7043,
+  "total_cols": 21,
+  "duplicate_rows": 0,
+  "duplicate_ids": 0,
+  "raw_numeric_cols": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges"
+  ],
+  "raw_categorical_cols": [
+    "customerID",
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "TotalCharges",
+    "Churn"
+  ],
+  "blank_total_charges_count": 11,
+  "blank_total_charges_tenures": {
+    "0": 11
+  },
+  "churn_counts": {
+    "No": 5174,
+    "Yes": 1869
+  },
+  "churn_ratios_pct": {
+    "No": 73.46,
+    "Yes": 26.54
+  },
+  "column_summary": [
+    {
+      "Sutun": "customerID",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 7043
+    },
+    {
+      "Sutun": "gender",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 2
+    },
+    {
+      "Sutun": "SeniorCitizen",
+      "Veri_Turu": "int64",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 2
+    },
+    {
+      "Sutun": "Partner",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 2
+    },
+    {
+      "Sutun": "Dependents",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 2
+    },
+    {
+      "Sutun": "tenure",
+      "Veri_Turu": "int64",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 73
+    },
+    {
+      "Sutun": "PhoneService",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 2
+    },
+    {
+      "Sutun": "MultipleLines",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 3
+    },
+    {
+      "Sutun": "InternetService",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 3
+    },
+    {
+      "Sutun": "OnlineSecurity",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 3
+    },
+    {
+      "Sutun": "OnlineBackup",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 3
+    },
+    {
+      "Sutun": "DeviceProtection",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 3
+    },
+    {
+      "Sutun": "TechSupport",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 3
+    },
+    {
+      "Sutun": "StreamingTV",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 3
+    },
+    {
+      "Sutun": "StreamingMovies",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 3
+    },
+    {
+      "Sutun": "Contract",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 3
+    },
+    {
+      "Sutun": "PaperlessBilling",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 2
+    },
+    {
+      "Sutun": "PaymentMethod",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 4
+    },
+    {
+      "Sutun": "MonthlyCharges",
+      "Veri_Turu": "float64",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 1585
+    },
+    {
+      "Sutun": "TotalCharges",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 11,
+      "Benzersiz_Deger": 6531
+    },
+    {
+      "Sutun": "Churn",
+      "Veri_Turu": "object (metin)",
+      "Eksik_NaN": 0,
+      "Gizli_Bosluk": 0,
+      "Benzersiz_Deger": 2
+    }
+  ]
+}

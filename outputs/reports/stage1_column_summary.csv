@@ -1,0 +1,22 @@
+﻿Sutun,Veri_Turu,Eksik_NaN,Gizli_Bosluk,Benzersiz_Deger
+customerID,object (metin),0,0,7043
+gender,object (metin),0,0,2
+SeniorCitizen,int64,0,0,2
+Partner,object (metin),0,0,2
+Dependents,object (metin),0,0,2
+tenure,int64,0,0,73
+PhoneService,object (metin),0,0,2
+MultipleLines,object (metin),0,0,3
+InternetService,object (metin),0,0,3
+OnlineSecurity,object (metin),0,0,3
+OnlineBackup,object (metin),0,0,3
+DeviceProtection,object (metin),0,0,3
+TechSupport,object (metin),0,0,3
+StreamingTV,object (metin),0,0,3
+StreamingMovies,object (metin),0,0,3
+Contract,object (metin),0,0,3
+PaperlessBilling,object (metin),0,0,2
+PaymentMethod,object (metin),0,0,4
+MonthlyCharges,float64,0,0,1585
+TotalCharges,object (metin),0,11,6531
+Churn,object (metin),0,0,2

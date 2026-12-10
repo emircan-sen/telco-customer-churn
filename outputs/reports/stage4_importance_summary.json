@@ -1,0 +1,100 @@
+{
+  "top_5_permutation_features": [
+    {
+      "Feature_Raw": "Contract",
+      "Feature_TR": "Sözleşme Türü (Contract)",
+      "Importance_Mean": 0.07017317247496263
+    },
+    {
+      "Feature_Raw": "tenure",
+      "Feature_TR": "Abonelik Süresi (tenure)",
+      "Importance_Mean": 0.06805600764680035
+    },
+    {
+      "Feature_Raw": "MonthlyCharges",
+      "Feature_TR": "Aylık Ücret ($)",
+      "Importance_Mean": 0.027758057988236894
+    },
+    {
+      "Feature_Raw": "MultipleLines",
+      "Feature_TR": "Çoklu Hat",
+      "Importance_Mean": 0.004932444651114613
+    },
+    {
+      "Feature_Raw": "PaymentMethod",
+      "Feature_TR": "Ödeme Yöntemi",
+      "Importance_Mean": 0.004453400156724819
+    }
+  ],
+  "top_5_churn_risk_drivers_lr": [
+    {
+      "Feature": "InternetService_Fiber optic",
+      "Coefficient": 1.1508097526926813
+    },
+    {
+      "Feature": "TotalServices",
+      "Coefficient": 0.6541700993226872
+    },
+    {
+      "Feature": "ChargeToTenureRatio",
+      "Coefficient": 0.3493020626301317
+    },
+    {
+      "Feature": "TotalCharges",
+      "Coefficient": 0.27734586162489555
+    },
+    {
+      "Feature": "StreamingMovies_Yes",
+      "Coefficient": 0.26864810488683055
+    }
+  ],
+  "top_5_retention_protectors_lr": [
+    {
+      "Feature": "StreamingMovies_No internet service",
+      "Coefficient": -0.3453083522189504
+    },
+    {
+      "Feature": "ContractMonths",
+      "Coefficient": -0.5650501099482516
+    },
+    {
+      "Feature": "tenure",
+      "Coefficient": -0.7377184197599954
+    },
+    {
+      "Feature": "InternetService_DSL",
+      "Coefficient": -1.0330134849377424
+    },
+    {
+      "Feature": "MonthlyCharges",
+      "Coefficient": -1.4265011579402027
+    }
+  ],
+  "top_5_tree_features": [
+    {
+      "Feature": "Contract_Month-to-month",
+      "RF_Importance": 0.10691320518124901,
+      "XGB_Importance": 0.24724677205085754
+    },
+    {
+      "Feature": "ContractMonths",
+      "RF_Importance": 0.08709844980056654,
+      "XGB_Importance": 0.157802015542984
+    },
+    {
+      "Feature": "ChargeToTenureRatio",
+      "RF_Importance": 0.13348024158099897,
+      "XGB_Importance": 0.03363516554236412
+    },
+    {
+      "Feature": "ChargePerService",
+      "RF_Importance": 0.0859703967291207,
+      "XGB_Importance": 0.03862372413277626
+    },
+    {
+      "Feature": "MonthToMonth_ECheck",
+      "RF_Importance": 0.04739457890182708,
+      "XGB_Importance": 0.04045143350958824
+    }
+  ]
+}

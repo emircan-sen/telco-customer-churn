@@ -1,0 +1,96 @@
+{
+  "champion_exp_id": "E3_XGB_Tuned",
+  "champion_model_name": "XGBoost",
+  "best_params": {
+    "E1_LR_Tuned": {
+      "C": 3.0,
+      "solver": "liblinear"
+    },
+    "E2_RF_Tuned": {
+      "max_depth": 8,
+      "min_samples_leaf": 10,
+      "n_estimators": 350
+    },
+    "E3_XGB_Tuned": {
+      "learning_rate": 0.03,
+      "max_depth": 3,
+      "min_child_weight": 7,
+      "n_estimators": 150
+    },
+    "E4_LGBM_Tuned": {
+      "learning_rate": 0.03,
+      "max_depth": 3,
+      "n_estimators": 150,
+      "num_leaves": 15
+    }
+  },
+  "default_threshold": 0.5,
+  "optimal_f1_threshold": 0.52,
+  "high_recall_threshold": 0.46,
+  "total_experiments": 33,
+  "train_size": 5634,
+  "test_size": 1409,
+  "cv_folds": 5,
+  "random_state": 42,
+  "champion_test_metrics_opt": {
+    "Accuracy": 0.7544,
+    "Precision": 0.5249,
+    "Recall": 0.7888,
+    "F1": 0.6303,
+    "ROC_AUC": 0.8463
+  },
+  "champion_test_metrics_050": {
+    "Accuracy": 0.7459,
+    "Precision": 0.5138,
+    "Recall": 0.7968,
+    "F1": 0.6247,
+    "ROC_AUC": 0.8463
+  },
+  "journey": [
+    {
+      "Adim": "1. Ham Baseline\n(Dengesiz LR)",
+      "Exp_ID": "A1_LR_Base",
+      "Test_Acc": 0.8055,
+      "Test_Prec": 0.6572,
+      "Test_Rec": 0.5588,
+      "Test_F1": 0.604,
+      "Test_AUC": 0.8421
+    },
+    {
+      "Adim": "2. Dengeli\n(class_weight)",
+      "Exp_ID": "C1_LR_Balanced",
+      "Test_Acc": 0.7381,
+      "Test_Prec": 0.5043,
+      "Test_Rec": 0.7834,
+      "Test_F1": 0.6136,
+      "Test_AUC": 0.8416
+    },
+    {
+      "Adim": "3. Öznitelik Müh.\n(+10 Özellik)",
+      "Exp_ID": "D2_LR_FE_Pruned",
+      "Test_Acc": 0.7417,
+      "Test_Prec": 0.5087,
+      "Test_Rec": 0.7781,
+      "Test_F1": 0.6152,
+      "Test_AUC": 0.8466
+    },
+    {
+      "Adim": "4. GridSearchCV\n(XGBoost)",
+      "Exp_ID": "E3_XGB_Tuned",
+      "Test_Acc": 0.7459,
+      "Test_Prec": 0.5138,
+      "Test_Rec": 0.7968,
+      "Test_F1": 0.6247,
+      "Test_AUC": 0.8463
+    },
+    {
+      "Adim": "5. Eşik Opt.\n(t=0.52)",
+      "Exp_ID": "E5_Champion_OptF1",
+      "Test_Acc": 0.7544,
+      "Test_Prec": 0.5249,
+      "Test_Rec": 0.7888,
+      "Test_F1": 0.6303,
+      "Test_AUC": 0.8463
+    }
+  ]
+}
