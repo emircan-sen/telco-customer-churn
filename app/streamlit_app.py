@@ -58,15 +58,49 @@ st.markdown(
 
 @st.cache_resource
 def load_models():
-    models = {
-        "Şampiyon Model": joblib.load(MODELS_DIR / "best_model_pipeline.joblib"),
-        "Lojistik Regresyon (Tuned)": joblib.load(MODELS_DIR / "lr_tuned_pipeline.joblib"),
-        "Rastgele Orman (Tuned)": joblib.load(MODELS_DIR / "rf_tuned_pipeline.joblib"),
-        "XGBoost (Tuned)": joblib.load(MODELS_DIR / "xgb_tuned_pipeline.joblib"),
-        "LightGBM (Tuned)": joblib.load(MODELS_DIR / "lgbm_tuned_pipeline.joblib"),
-        "Karar Ağacı (Budanmış)": joblib.load(MODELS_DIR / "dt_pruned_pipeline.joblib"),
-    }
-    return models
+    try:
+        return {
+            "Şampiyon Model": joblib.load(MODELS_DIR / "best_model_pipeline.joblib"),
+            "Lojistik Regresyon (Tuned)": joblib.load(MODELS_DIR / "lr_tuned_pipeline.joblib"),
+            "Rastgele Orman (Tuned)": joblib.load(MODELS_DIR / "rf_tuned_pipeline.joblib"),
+            "XGBoost (Tuned)": joblib.load(MODELS_DIR / "xgb_tuned_pipeline.joblib"),
+            "LightGBM (Tuned)": joblib.load(MODELS_DIR / "lgbm_tuned_pipeline.joblib"),
+            "Karar Ağacı (Budanmış)": joblib.load(MODELS_DIR / "dt_pruned_pipeline.joblib"),
+        }
+    except Exception:
+        from sklearn.ensemble import RandomForestClassifier
+        from sklearn.linear_model import LogisticRegression
+        from sklearn.pipeline import Pipeline
+        from sklearn.tree import DecisionTreeClassifier
+        from lightgbm import LGBMClassifier
+        from xgboost import XGBClassifier
+        from src.config import RANDOM_STATE
+        from src.data_loader import TelcoFeatureEngineer, build_preprocessor, get_train_test_data
+
+        X_train, _, y_train, _, _, _ = get_train_test_data()
+        scale_pos_w = float((y_train == 0).sum() / (y_train == 1).sum())
+        with open(MODELS_DIR / "model_metadata.json", "r", encoding="utf-8") as f:
+            bp = json.load(f)["best_params"]
+
+        def _fit(est, add_fe=True, drop_w=True):
+            fe = TelcoFeatureEngineer(add_features=add_fe, drop_weak=drop_w)
+            prep = build_preprocessor(fe.transform(X_train.head(20)), scale_numeric=True)
+            return Pipeline([("fe", fe), ("prep", prep), ("model", est)]).fit(X_train, y_train)
+
+        lr_m = _fit(LogisticRegression(max_iter=2000, class_weight="balanced", random_state=RANDOM_STATE, **bp["E1_LR_Tuned"]))
+        rf_m = _fit(RandomForestClassifier(class_weight="balanced", random_state=RANDOM_STATE, n_jobs=1, **bp["E2_RF_Tuned"]))
+        xgb_m = _fit(XGBClassifier(scale_pos_weight=scale_pos_w, subsample=0.8, colsample_bytree=0.8, eval_metric="logloss", random_state=RANDOM_STATE, n_jobs=1, **bp["E3_XGB_Tuned"]))
+        lgbm_m = _fit(LGBMClassifier(class_weight="balanced", subsample=0.8, colsample_bytree=0.8, random_state=RANDOM_STATE, verbose=-1, n_jobs=1, **bp["E4_LGBM_Tuned"]))
+        dt_m = _fit(DecisionTreeClassifier(max_depth=5, min_samples_leaf=20, class_weight="balanced", random_state=RANDOM_STATE), add_fe=False, drop_w=False)
+
+        return {
+            "Şampiyon Model": xgb_m,
+            "Lojistik Regresyon (Tuned)": lr_m,
+            "Rastgele Orman (Tuned)": rf_m,
+            "XGBoost (Tuned)": xgb_m,
+            "LightGBM (Tuned)": lgbm_m,
+            "Karar Ağacı (Budanmış)": dt_m,
+        }
 
 
 @st.cache_data
